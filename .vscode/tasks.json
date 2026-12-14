@@ -1,0 +1,25 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Karel: opdracht 01 starten",
+      "type": "process",
+      "command": "bash",
+      "args": [".devcontainer/launch-karel.sh", "01"],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Karel: opdracht 05 starten",
+      "type": "process",
+      "command": "bash",
+      "args": [".devcontainer/launch-karel.sh", "05"],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    }
+  ]
+}
