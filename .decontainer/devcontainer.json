@@ -1,0 +1,38 @@
+{
+  "name": "Python Seminar",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "features": {
+    "ghcr.io/devcontainers/features/desktop-lite:1.2.10": {}
+  },
+  "forwardPorts": [
+    6080
+  ],
+  "portsAttributes": {
+    "6080": {
+      "label": "Karel window",
+      "onAutoForward": "openBrowser"
+    },
+    "5901": {
+      "onAutoForward": "ignore"
+    }
+  },
+  "postStartCommand": "bash .devcontainer/launch-karel.sh 01",
+  "customizations": {
+    "codespaces": {
+      "openFiles": [
+        "README.md",
+        "01-karel-the-robot/student.py"
+      ]
+    },
+    "vscode": {
+      "settings": {
+        "python.defaultInterpreterPath": "/usr/bin/python3"
+      },
+      "extensions": [
+        "ms-python.python"
+      ]
+    }
+  }
+}
