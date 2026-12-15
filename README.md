@@ -6,7 +6,7 @@ Schrijf je Python-code in GitHub Codespaces.
 
 1. Log in op GitHub. Kies **Use this template → Open in a codespace**. Zie je die optie niet? Kies **Code → Codespaces → Create codespace on main**.
 2. Wacht tot VS Code en de installatie klaar zijn. Het Karel-venster voor opdracht 01 start automatisch. Dit kan een aantal minuten duren.
-3. Het tabblad met het Karel-venster opent meestal vanzelf. Zo niet, open onderin VS Code **Ports** en klik op het wereldbolletje naast **Karel window** op poort **6080**. Zie je **Ports** niet, druk dan op `F1` en kies **Ports: Focus on Ports View**.
+3. Het tabblad met het Karel-venster opent meestal vanzelf. Zo niet, open onderin VS Code **Ports** en klik op het wereldbolletje naast **Karel window** op poort **6080**. 
 4. Klik op **Connect** als die knop in het Karel-tabblad verschijnt. Vraagt noVNC om een wachtwoord, gebruik dan `vscode`.
 
 <details>
@@ -19,7 +19,7 @@ Schrijf je Python-code in GitHub Codespaces.
 
 <details>
 <summary>Screenshots - Open het Karel-tabblad en maak verbinding</summary>
-Blokkeert Firefox het nieuwe tabblad? Open de geblokkeerde link via de melding bovenin de browser. Je kunt het Karel-tabblad ook openen via **Ports** in VS Code.
+Blokkeert Firefox het nieuwe tabblad? Open de geblokkeerde link via de melding bovenin de browser. Je kunt het Karel-tabblad ook openen via Ports in VS Code.
 
 ![Open het geblokkeerde Karel-tabblad via de melding in Firefox](Instruction_use_Codespace/03-Open_New_Tab.png)
 
@@ -31,8 +31,10 @@ Blokkeert Firefox het nieuwe tabblad? Open de geblokkeerde link via de melding b
 
 ## 2. Kies je opdracht
 
-- **Opdracht 01** · Het eerste Karel-venster hoort bij deze opdracht. Sluit je het venster, dan kun je het opnieuw openen via **Terminal → Run Task → Karel: opdracht 01 starten**.
-- **Opdracht 05** · Sluit het venster van opdracht 01 via het kruisje op het venster zelf. Ga in VS Code naar **Terminal → Run Task → Karel: opdracht 05 starten**. Het doolhof verschijnt in hetzelfde Karel-tabblad.
+- **Opdracht 01**   Links kun je opdracht 01 kiezen en open daar de `LEESMIJ.md` voor de instructies, en `student.py` voor het uitvoeren van de opdracht.
+
+  
+- **Opdracht 05**   Sluit het venster van opdracht 01 via het kruisje op het venster zelf. Kies dan links voor opdracht 05 en open daar de `LEESMIJ.md` voor de instructies, en `student.py` voor het uitvoeren van de opdracht. Als je deze code runt verschijnt het doolhof in hetzelfde Karel-tabblad.
 
 <details>
 <summary>Screenshots - Ga verder met opdracht 05</summary>
@@ -48,8 +50,8 @@ Je kunt opdracht 05 gewoon runnen.
 ## 3. Schrijf en test je code
 
 1. Open in VS Code de map van jouw opdracht. Lees `LEESMIJ.md` en bewerk `student.py`.
-2. Sla je wijzigingen op en klik in het Karel-tabblad op **Run Program**.
-3. Klik na elke wijziging en opslag op **Reset World** en daarna weer op **Run Program**.
+2. De wijzigingen worden automatisch opgeslagen. Klik dan in het Karel-tabblad op **Run Program**.
+3. Klik na elke wijziging op **Reset World** en daarna weer op **Run Program**.
 4. Tijdens het testen, verander **NIET** de naam `student.py`. Lever een kopie in met de bestandsnaam die in de opdracht staat.
 
 <details>
@@ -66,9 +68,8 @@ Je kunt opdracht 05 gewoon runnen.
 </details>
 
 ## 4. Bewaar je werk en ga een andere keer verder
-1. Sla `student.py` op in VS Code met `Ctrl+S`.
-2. Open [Your codespaces](https://github.com/codespaces), klik op **…** naast je Codespace en kies **Stop codespace**. Je opgeslagen bestanden blijven bewaard.
-3. Open de volgende keer via [Your codespaces](https://github.com/codespaces) **dezelfde Codespace**. Ga verder met je opdracht of open de map van opdracht 05. Gebruik **Use this template → Open in a codespace** alleen als je met een nieuwe werkruimte wilt beginnen.
+1. Open [Your codespaces](https://github.com/codespaces), klik op **…** naast je Codespace en kies **Stop codespace**. Je opgeslagen bestanden blijven bewaard.
+2. Open de volgende keer via [Your codespaces](https://github.com/codespaces) **dezelfde Codespace**. Ga verder met je opdracht of open de map van opdracht 05. Gebruik **Use this template → Open in a codespace** alleen als je met een nieuwe werkruimte wilt beginnen.
 
 <details>
 <summary>Screenshots - Stop je Codespace en open hem later opnieuw</summary>
