@@ -6,13 +6,11 @@
   "features": {
     "ghcr.io/devcontainers/features/desktop-lite:1.2.10": {}
   },
-  "forwardPorts": [
-    6080
-  ],
+  "forwardPorts": [6080],
   "portsAttributes": {
     "6080": {
       "label": "Karel window",
-      "onAutoForward": "openBrowser"
+      "onAutoForward": "openPreview"
     },
     "5901": {
       "onAutoForward": "ignore"
@@ -20,19 +18,12 @@
   },
   "postStartCommand": "bash .devcontainer/launch-karel.sh 01",
   "customizations": {
-    "codespaces": {
-      "openFiles": [
-        "README.md",
-        "01-karel-the-robot/student.py"
-      ]
-    },
     "vscode": {
       "settings": {
+        "workbench.startupEditor": "readme",
         "python.defaultInterpreterPath": "/usr/bin/python3"
       },
-      "extensions": [
-        "ms-python.python"
-      ]
+      "extensions": ["ms-python.python"]
     }
   }
 }
