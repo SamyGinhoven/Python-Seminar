@@ -21,7 +21,7 @@ Schrijf je Python-code in GitHub Codespaces.
 <summary>Screenshots - Open het Karel-tabblad en maak verbinding</summary>
 Blokkeert Firefox het nieuwe tabblad? Open de geblokkeerde link via de melding bovenin de browser. Je kunt het Karel-tabblad ook openen via **Ports** in VS Code.
 
-![Open het geblokkeerde Karel-tabblad via de melding in Firefox](Instruction_use_Codespace/03-Open_New_Tab(1).png)
+![Open het geblokkeerde Karel-tabblad via de melding in Firefox](Instruction_use_Codespace/03-Open_New_Tab.png)
 
 ![Open Karel window op poort 6080 via Ports in VS Code](Instruction_use_Codespace/04-Open_New_Tab_via_Ports.png)
 
@@ -39,7 +39,7 @@ Blokkeert Firefox het nieuwe tabblad? Open de geblokkeerde link via de melding b
 
 ![Voer student.py van opdracht 05 uit in dezelfde Codespace](Instruction_use_Codespace/10-Start_Exercise_5.png)
 
-Je kunt daarna opdracht 05 gewoon uitvoeren.
+Je kunt opdracht 05 gewoon runnen.
 
 ![Het doolhof van opdracht 05 verschijnt in het bestaande Karel-tabblad](Instruction_use_Codespace/11-Exercise_5_will_be_Loaded.png)
 
