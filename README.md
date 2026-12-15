@@ -11,6 +11,7 @@ Schrijf je Python-code in GitHub Codespaces.
 
 <details>
 <summary>Screenshots - Open Codespace</summary>
+  
 ![Kies Use this template en daarna Open in a codespace](Instruction_use_Codespace/01-Open_Template_in_Codespace.png)
 
 ![Vertrouw de werkmap als VS Code daarom vraagt](Instruction_use_Codespace/02-Trust_Folder.png)
