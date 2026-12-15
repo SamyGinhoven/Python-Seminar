@@ -11,20 +11,20 @@ Schrijf je Python-code in GitHub Codespaces.
 
 <details>
 <summary>Screenshots - Open Codespace</summary>
-![Kies Use this template en daarna Open in a codespace](docs/codespaces/01-Open_Template_in_Codespace.png)
+![Kies Use this template en daarna Open in a codespace](Instruction_use_Codespace/01-Open_Template_in_Codespace.png)
 
-![Vertrouw de werkmap als VS Code daarom vraagt](docs/codespaces/02-Trust_Folder.png)
+![Vertrouw de werkmap als VS Code daarom vraagt](Instruction_use_Codespace/02-Trust_Folder.png)
 </details>
 
 <details>
 <summary>Screenshots - Open het Karel-tabblad en maak verbinding</summary>
 Blokkeert Firefox het nieuwe tabblad? Open de geblokkeerde link via de melding bovenin de browser. Je kunt het Karel-tabblad ook openen via **Ports** in VS Code.
 
-![Open het geblokkeerde Karel-tabblad via de melding in Firefox](docs/codespaces/03-Open_New_Tab(1).png)
+![Open het geblokkeerde Karel-tabblad via de melding in Firefox](Instruction_use_Codespace/03-Open_New_Tab(1).png)
 
-![Open Karel window op poort 6080 via Ports in VS Code](docs/codespaces/04-Open_New_Tab_via_Ports.png)
+![Open Karel window op poort 6080 via Ports in VS Code](Instruction_use_Codespace/04-Open_New_Tab_via_Ports.png)
 
-![Klik op Connect in het noVNC-tabblad](docs/codespaces/05-Connect_noVNC.png)
+![Klik op Connect in het noVNC-tabblad](Instruction_use_Codespace/05-Connect_noVNC.png)
 
 </details>
 
@@ -34,13 +34,13 @@ Blokkeert Firefox het nieuwe tabblad? Open de geblokkeerde link via de melding b
 - **Opdracht 05** · Sluit het venster van opdracht 01 via het kruisje op het venster zelf. Ga in VS Code naar **Terminal → Run Task → Karel: opdracht 05 starten**. Het doolhof verschijnt in hetzelfde Karel-tabblad.
 
 <details>
-<summary>Screenshots · Ga verder met opdracht 05</summary>
+<summary>Screenshots - Ga verder met opdracht 05</summary>
 
-![Voer student.py van opdracht 05 uit in dezelfde Codespace](docs/codespaces/10-Start_Exercise_5.png)
+![Voer student.py van opdracht 05 uit in dezelfde Codespace](Instruction_use_Codespace/10-Start_Exercise_5.png)
 
 Je kunt daarna opdracht 05 gewoon uitvoeren.
 
-![Het doolhof van opdracht 05 verschijnt in het bestaande Karel-tabblad](docs/codespaces/11-Exercise_5_will_be_Loaded.png)
+![Het doolhof van opdracht 05 verschijnt in het bestaande Karel-tabblad](Instruction_use_Codespace/11-Exercise_5_will_be_Loaded.png)
 
 </details>
 
@@ -54,13 +54,13 @@ Je kunt daarna opdracht 05 gewoon uitvoeren.
 <details>
 <summary>Screenshots - Lees de opdracht en test je code</summary>
 
-![Ga terug naar het VS Code-tabblad](docs/codespaces/06-Go_Back_to_Code.png)
+![Ga terug naar het VS Code-tabblad](Instruction_use_Codespace/06-Go_Back_to_Code.png)
 
-![Lees LEESMIJ.md in de map van je opdracht](docs/codespaces/07-README_for_Exercise.png)
+![Lees LEESMIJ.md in de map van je opdracht](Instruction_use_Codespace/07-README_for_Exercise.png)
 
-![Open student.py en gebruik Run Python File als het Karel-venster gesloten is](docs/codespaces/08-Run_Student-py.png)
+![Open student.py en gebruik Run Python File als het Karel-venster gesloten is](Instruction_use_Codespace/08-Run_Student-py.png)
 
-![Klik op Reset World om Karel te resetten voordat je opnieuw test](docs/codespaces/09-Run_World.png)
+![Klik op Reset World om Karel te resetten voordat je opnieuw test](Instruction_use_Codespace/09-Run_World.png)
 
 </details>
 
@@ -72,9 +72,9 @@ Je kunt daarna opdracht 05 gewoon uitvoeren.
 <details>
 <summary>Screenshots - Stop je Codespace en open hem later opnieuw</summary>
 
-![Kies Stop codespace in het menu naast je Codespace](docs/codespaces/12-Stop_Codespace.png)
+![Kies Stop codespace in het menu naast je Codespace](Instruction_use_Codespace/12-Stop_Codespace.png)
 
-![Klik de volgende keer op de naam van dezelfde Codespace](docs/codespaces/13-Restart_Codespace.png)
+![Klik de volgende keer op de naam van dezelfde Codespace](Instruction_use_Codespace/13-Restart_Codespace.png)
 
 </details>
 
