@@ -10,7 +10,7 @@
   "portsAttributes": {
     "6080": {
       "label": "Karel window",
-      "onAutoForward": "openPreview"
+      "onAutoForward": "openBrowser"
     },
     "5901": {
       "onAutoForward": "ignore"
